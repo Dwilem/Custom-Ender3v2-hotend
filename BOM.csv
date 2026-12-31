@@ -1,0 +1,25 @@
+Mounting system:;;;;;;;;
+;;;;;;;;
+PART;TYPE;QTY;UNIT PRICE;LINE TOTAL;LINK;VENDOR;FUNDING;NOTES
+ASA plastic;Material;1 roll;12,1;12,1;https://filacraft.lt/products/asa-3d-plastikas-1-75-mm-0-850-kg-oranzinis?variant=52936533377363;Local supplier;Paying myself;I recommend using ASA or ABS if possible, though it can be replaced by PETG
+DIN912 M3 18mm;Hardware;4;0,07;0,2736;https://boltworld.co.uk/products/m3-x-18mm-socket-cap-screw-high-tensile-grade-12-9-self-colour-din-912/;Local supplier;Paying myself;Price if buying 100 pieces
+DIN912 M3 5mm;Hardware;12;0,05;0,6;https://www.lemona.lt/screw-m3x5-head-cheese-head-cut-hexagon-socket-steel-zinc.html;Local supplier;Paying myself;
+DIN912 M3 10mm;Hardware;10;0,01;0,1;https://www.senukai.lt/p/varztas-din-912-haushalt-3-mm-x-10-mm-500-vnt/hyky;Local supplier;Paying myself;Price if buying 500 pieces
+DIN912 M3 20mm;Hardware;2;0,1;0,2;https://rcl.lt/products/it12m320a4-varztas-m3x20mm-hex-2-5mm-din912-nerudyjantis-plienas-a4;Local supplier;Paying myself;
+M3 Brass Heat Set Inserts;Hardware;22;0,0779;1,7138;https://www.aliexpress.com/item/1005013442754465.html?spm=a2g0o.order_list.order_list_main.17.62e91802HytpKa;Aliexpress;Paying myself;Price if buying 100 pieces
+;;;;;;;;
+;;;Total;14,9874;;;;
+;;;;;;;;
+Hotend parts:;;;;;;;;
+;;;;;;;;
+PART;TYPE;QTY;UNIT PRICE;LINE TOTAL;LINK;VENDOR;FUNDING;NOTES
+ E3D V6 Volcano Hotend 24V;Part;1;23,29;23,29;https://www.aliexpress.com/item/1005012912090904.html?spm=a2g0o.productlist.main.1.4f724f07GZB9nE&algo_pvid=d723ddaf-ec3b-490e-b45e-e124c78feca8&algo_exp_id=d723ddaf-ec3b-490e-b45e-e124c78feca8-0&pdp_ext_f=%7B%22order%22%3A%2217%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40z%21R%2121.99%2121.99%21%21%2122.75%2122.75%21%402103849717987397485924805e0f16%2112000059727376532%21sea%21LT%216014937159%21X%211%210%21n_tag%3A-29919%3Bd%3A2dd1b04c%3Bm03_new_user%3A-29895&curPageLogUid=r5OawS9r7bJN&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005012912090904%7C_p_origin_prod%3A;Aliexpress;Paying myself;
+BMG Dual Drive Extruder;Part;1;10,09;10,09;https://www.aliexpress.com/item/1005007306772900.html?spm=a2g0o.order_list.order_list_main.102.138b1802S3KguG;Aliexpress;Paying myself;
+Nema17 17HS4023 ;Part;1;7,99;7,99;https://www.aliexpress.com/item/1005006722496911.html?spm=a2g0o.store_pc_home.promoteWysiwyg_1145723184.1005006722496911;Aliexpress;Paying myself;
+Creality CR Touch Kit ;Part;1;23,79;23,79;https://www.aliexpress.com/item/1005009622915585.html?spm=a2g0o.productlist.main.1.74ed7c772lieNr&algo_pvid=dc3f46d2-c9b2-41a8-916b-744a2332f6cd&algo_exp_id=dc3f46d2-c9b2-41a8-916b-744a2332f6cd-0&pdp_ext_f=%7B%22order%22%3A%221670%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40z%21R%2144.78%2122.39%21%21%2146.33%2123.16%21%400b88ab7917987399196512424e0f4f%2112000049662770573%21sea%21LT%216014937159%21X%211%210%21n_tag%3A-29919%3Bd%3A2dd1b04c%3Bm03_new_user%3A-29895&curPageLogUid=HG1mM4Mf0vLG&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005009622915585%7C_p_origin_prod%3A;Aliexpress;Paying myself;
+Radial Fan 5015;Part;2;2,16;4,32;https://www.aliexpress.com/item/1005009418576796.html?spm=a2g0o.productlist.main.8.1507234bvzK2Jm&aem_p4p_detail=20261231100112801994463064000001637941&algo_pvid=ea7883db-300b-4ff3-b70e-11d09b1fe295&algo_exp_id=ea7883db-300b-4ff3-b70e-11d09b1fe295-7&pdp_ext_f=%7B%22order%22%3A%22455%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40z%21R%214.04%214.32%21%21%2127.84%2129.75%21%40210384a717987400728267145e0db7%2112000049041046158%21sea%21LT%216014937159%21X%211%210%21n_tag%3A-29919%3Bd%3A2dd1b04c%3Bm03_new_user%3A-29895&curPageLogUid=fB8bOejE7ifm&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005009418576796%7C_p_origin_prod%3A&search_p4p_id=20261231100112801994463064000001637941_2;Aliexpress;Paying myself;
+Cooling Fan 4010;Part;1;3,04;3,04;https://www.aliexpress.com/item/1005007548544972.html?spm=a2g0o.productlist.main.5.660422c1cvXeXe&algo_pvid=72628eae-8627-40f2-b6d1-37de86487c8a&algo_exp_id=72628eae-8627-40f2-b6d1-37de86487c8a-4&pdp_ext_f=%7B%22order%22%3A%221082%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40z%21R%212.82%213.04%21%21%212.92%213.15%21%4021613be817987401249307526e10cf%2112000041262659115%21sea%21LT%216014937159%21X%211%210%21n_tag%3A-29919%3Bd%3A2dd1b04c%3Bm03_new_user%3A-29895&curPageLogUid=RpcSASA1kCor&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005007548544972%7C_p_origin_prod%3A;Aliexpress;Paying myself;Should already be available from stock hotend
+;;;;;;;;
+;;;Total;72,52;;;;
+;;;;;;;;
+Total estimate for the entire hotend;87,5074;;;;;;;
