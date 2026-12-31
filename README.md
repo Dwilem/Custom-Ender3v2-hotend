@@ -40,29 +40,22 @@ The air duck designs are CFD optimized and tested. Air is directed under the noz
 
 # BOM
 
-## Mounting System
-
-| Part | Type | Qty | Unit Price | Line Total | Link | Vendor | Funding | Notes |
-| :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| ASA plastic | Material | 1 roll | 12,10 | 12,10 | [link](https://filacraft.lt/products/asa-3d-plastikas-1-75-mm-0-850-kg-oranzinis?variant=52936533377363) | Local supplier | Paying myself | I recommend using ASA or ABS if possible, though it can be replaced by PETG |
-| DIN912 M3 18mm | Hardware | 4 | 0,07 | 0,2736 | [link](https://boltworld.co.uk/products/m3-x-18mm-socket-cap-screw-high-tensile-grade-12-9-self-colour-din-912/) | Local supplier | Paying myself | Price if buying 100 pieces |
-| DIN912 M3 5mm | Hardware | 12 | 0,05 | 0,60 | [link](https://www.lemona.lt/screw-m3x5-head-cheese-head-cut-hexagon-socket-steel-zinc.html) | Local supplier | Paying myself | |
-| DIN912 M3 10mm | Hardware | 10 | 0,01 | 0,10 | [link](https://www.senukai.lt/p/varztas-din-912-haushalt-3-mm-x-10-mm-500-vnt/hyky) | Local supplier | Paying myself | Price if buying 500 pieces |
-| DIN912 M3 20mm | Hardware | 2 | 0,10 | 0,20 | [link](https://rcl.lt/products/it12m320a4-varztas-m3x20mm-hex-2-5mm-din912-nerudyjantis-plienas-a4) | Local supplier | Paying myself | |
-| M3 Brass Heat Set Inserts | Hardware | 22 | 0,0779 | 1,7138 | [link](https://www.aliexpress.com/item/1005013442754465.html) | Aliexpress | Paying myself | Price if buying 100 pieces |
-| **Total** | | | | **14,9874** | | | | |
-
-## Hotend Parts
-
-| Part | Type | Qty | Unit Price | Line Total | Link | Vendor | Funding | Notes |
-| :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| E3D V6 Volcano Hotend 24V | Part | 1 | 23,29 | 23,29 | [link](https://www.aliexpress.com/item/1005012912090904.html) | Aliexpress | Paying myself | |
-| BMG Dual Drive Extruder | Part | 1 | 10,09 | 10,09 | [link](https://www.aliexpress.com/item/1005007306772900.html) | Aliexpress | Paying myself | |
-| Nema17 17HS4023 | Part | 1 | 7,99 | 7,99 | [link](https://www.aliexpress.com/item/1005006722496911.html) | Aliexpress | Paying myself | |
-| Creality CR Touch Kit | Part | 1 | 23,79 | 23,79 | [link](https://www.aliexpress.com/item/1005009622915585.html) | Aliexpress | Paying myself | |
-| Radial Fan 5015 | Part | 2 | 2,16 | 4,32 | [link](https://www.aliexpress.com/item/1005009418576796.html) | Aliexpress | Paying myself | |
-| Cooling Fan 4010 | Part | 1 | 3,04 | 3,04 | [link](https://www.aliexpress.com/item/1005007548544972.html) | Aliexpress | Paying myself | Should already be available from stock hotend |
-| **Total** | | | | **72,52** | | | | |
+| Part | Type | Qty | Unit Price | Line Total | Vendor | Funding | Notes |
+| :--- | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
+| ASA plastic | Material | 1 roll | 12,10 | 12,10 | Local supplier ([link](https://filacraft.lt/products/asa-3d-plastikas-1-75-mm-0-850-kg-oranzinis?variant=52936533377363)) | Paying myself | I recommend using ASA or ABS if possible, though it can be replaced by PETG |
+| DIN912 M3 18mm | Hardware | 4 | 0,07 | 0,2736 | Local supplier ([link](https://boltworld.co.uk/products/m3-x-18mm-socket-cap-screw-high-tensile-grade-12-9-self-colour-din-912/)) | Paying myself | Price if buying 100 pieces |
+| DIN912 M3 5mm | Hardware | 12 | 0,05 | 0,60 | Local supplier ([link](https://www.lemona.lt/screw-m3x5-head-cheese-head-cut-hexagon-socket-steel-zinc.html)) | Paying myself | |
+| DIN912 M3 10mm | Hardware | 10 | 0,01 | 0,10 | Local supplier ([link](https://www.senukai.lt/p/varztas-din-912-haushalt-3-mm-x-10-mm-500-vnt/hyky)) | Paying myself | Price if buying 500 pieces |
+| DIN912 M3 20mm | Hardware | 2 | 0,10 | 0,20 | Local supplier ([link](https://rcl.lt/products/it12m320a4-varztas-m3x20mm-hex-2-5mm-din912-nerudyjantis-plienas-a4)) | Paying myself | |
+| M3 Brass Heat Set Inserts | Hardware | 22 | 0,0779 | 1,7138 | Aliexpress ([link](https://www.aliexpress.com/item/1005013442754465.html)) | Paying myself | Price if buying 100 pieces |
+| E3D V6 Volcano Hotend 24V | Part | 1 | 23,29 | 23,29 | Aliexpress ([link](https://www.aliexpress.com/item/1005012912090904.html)) | Paying myself | |
+| BMG Dual Drive Extruder | Part | 1 | 10,09 | 10,09 | Aliexpress ([link](https://www.aliexpress.com/item/1005007306772900.html)) | Paying myself | |
+| Nema17 17HS4023 | Part | 1 | 7,99 | 7,99 | Aliexpress ([link](https://www.aliexpress.com/item/1005006722496911.html)) | Paying myself | |
+| Creality CR Touch Kit | Part | 1 | 23,79 | 23,79 | Aliexpress ([link](https://www.aliexpress.com/item/1005009622915585.html)) | Paying myself | |
+| Radial Fan 5015 | Part | 2 | 2,16 | 4,32 | Aliexpress ([link](https://www.aliexpress.com/item/1005009418576796.html)) | Paying myself | |
+| Cooling Fan 4010 | Part | 1 | 3,04 | 3,04 | Aliexpress ([link](https://www.aliexpress.com/item/1005007548544972.html)) | Paying myself | Should already be available from stock hotend |
+| Shipping | Shipping | 1 | 0,00 | 0,00 | Aliexpress ([link](https://www.aliexpress.com/)) | Paying myself | Update with actual shipping cost |
+| **Total** | | | | **87,51** | | | |
 
 
 
